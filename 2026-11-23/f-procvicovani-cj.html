@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><title>F – procvičování ČJ (týden 30. 11. – 4. 12. 2026)</title><style>
+/* Procvičovací listy – jednotný styl. Neměnit per list; změny dělat jen zde. */
+@page { size: A4; margin: 14mm; }
+* { box-sizing: border-box; }
+body { font-family: 'Open Sans','Noto Sans','DejaVu Sans',sans-serif; font-size: 12.5pt; color: #222; line-height: 1.45; margin: 0; }
+a { color: #1f5fa8; text-decoration: none; }
+
+/* Hlavička */
+h1 { color: #1f5fa8; font-size: 26pt; margin: 0 0 4px; }
+.sub { color: #666; font-size: 10.5pt; margin-bottom: 10px; }
+.parent { background: #fffbea; border-left: 5px solid #e8b900; padding: 8px 12px; font-size: 11pt; margin: 8px 0 12px; }
+
+/* Oddíly */
+h2 { color: #1f5fa8; font-size: 17pt; margin: 18px 0 8px; padding-top: 2px; }
+h2.first { margin-top: 6px; }
+h3 { font-size: 13pt; margin: 14px 0 6px; }
+.tip { background: #f2f8f0; border-left: 4px solid #3a9a3a; padding: 5px 10px; font-size: 10.5pt; margin: 4px 0 8px; }
+.legend { border: 1px solid #bbb; border-radius: 8px; padding: 6px 12px; font-size: 10.5pt; margin: 4px 0 8px; }
+.box { border: 1px solid #bbb; border-radius: 8px; padding: 8px 12px; margin: 6px 0 10px; }
+.box p { margin: 4px 0 10px; line-height: 2.1; }
+.reading { border: 1px solid #bbb; border-radius: 8px; padding: 10px 14px; margin: 6px 0 10px; background: #fafafa; line-height: 1.6; }
+.small { font-size: 10.5pt; color: #444; }
+p.text { margin: 4px 0 8px; }
+
+/* Tabulky */
+table { border-collapse: collapse; width: 100%; margin: 4px 0 10px; }
+th, td { border: 1px solid #bbb; padding: 4px 8px; text-align: left; font-size: 11pt; vertical-align: top; }
+th { background: #f0f0f0; }
+td.tall { height: 70px; }
+td.mid { height: 34px; }
+
+/* Mřížky položek */
+.grid { display: grid; gap: 4px 16px; margin: 2px 0 8px; }
+.grid > div { padding: 3px 0; }
+.c1 { grid-template-columns: 1fr; }
+.c2 { grid-template-columns: repeat(2, 1fr); }
+.c3 { grid-template-columns: repeat(3, 1fr); }
+.c4 { grid-template-columns: repeat(4, 1fr); }
+.c5 { grid-template-columns: repeat(5, 1fr); }
+
+/* Místa k doplnění */
+.b, .bl, .bw { display: inline-block; border-bottom: 1.3px solid #333; height: 1em; }
+.b { min-width: 22px; }
+.bl { min-width: 60px; }
+.bw { min-width: 120px; }
+.line { border-bottom: 1px solid #999; height: 26px; }
+
+/* Otázky, výpočty, slovní úlohy */
+ol.q { padding-left: 22px; margin: 4px 0; }
+ol.q li { margin: 4px 0 8px; }
+.calc { display: grid; gap: 6px 16px; margin: 4px 0 10px; }
+.calc > div { height: 105px; }
+.wp { margin: 8px 0 12px; }
+.wp .l { color: #555; font-size: 11pt; }
+.space { width: 100%; }
+
+/* Řešení */
+.page { break-before: page; page-break-before: always; }
+.sol h1 { font-size: 20pt; }
+.sol h3 { color: #1f5fa8; margin: 12px 0 4px; }
+.sol p { margin: 2px 0; font-size: 10.5pt; }
+
+/* Stránkování: nadpisy a nápovědy nenechávat osamocené, bloky nedělit */
+h2, h3, .tip, .legend, .small { break-after: avoid; page-break-after: avoid; }
+table, .grid, .box, .reading, .wp, ol.q li, .calc, .parent, .sol p, .keep { break-inside: avoid; page-break-inside: avoid; }
+</style></head><body>
+<h1>Procvičování – F · Čeština 📝</h1>
+<div class="sub">4. ročník · podle třídní knihy 23.–27. 11.: vyjmenovaná slova po B, L, M, P, opakování vzorů středního rodu, věta týdne (slovní druhy), pověsti O mistru Hanušovi a O kněžně Libuši</div>
+<div class="parent"><b>Pro rodiče:</b> Ve škole se tento týden opakovala <b>vyjmenovaná slova po B, L, M, P</b> a <b>vzory středního rodu</b>, ve větě týdne slovní druhy; v čítankových hodinách pověsti (mistr Hanuš, kněžna Libuše) a pranostiky ke sv. Kateřině. Nejvíc pomůže <b>Čeština 1</b> (vyjmenovaná slova se záludnostmi) a <b>Čeština 3</b> (podmět a přísudek). Stačí 20–30 minut denně. Řešení jsou na konci.</div>
+<h3>Plán</h3><table><tr><th style="width:32%">Den</th><th>Co procvičit</th></tr><tr><td>Po 30. 11.</td><td>Čeština 1 (A, B), Diktát A</td></tr><tr><td>Út 1. 12.</td><td>Čeština 2 (vzory středního rodu)</td></tr><tr><td>St 2. 12. (divadlo)</td><td>jen Čeština 1 C – 5 minut</td></tr><tr><td>Čt 3. 12.</td><td>Čeština 3 (slovní druhy, podmět a přísudek)</td></tr><tr><td>Pá 4. 12.</td><td>Čeština 4 (čtení), Diktát B</td></tr></table>
+<h2>📜 Čeština 1 – Vyjmenovaná slova po B, L, M, P</h2>
+<div class="tip">Po B, L, M, P píšeme <b>y/ý</b> jen ve vyjmenovaných a příbuzných slovech. Pozor na slova, která vyjmenovaná nejsou: <i>bitva</i> (od bít), <i>listí</i>, <i>mince</i>, <i>pila</i>.</div>
+<h3>A. Doplň i / í nebo y / ý</h3>
+<div class="grid c4"><div>1. b<span class="b"></span>dlet</div><div>2. b<span class="b"></span>lý</div><div>3. kob<span class="b"></span>la</div><div>4. b<span class="b"></span>k</div><div>5. b<span class="b"></span>tva</div><div>6. ob<span class="b"></span>vatel</div><div>7. l<span class="b"></span>že</div><div>8. ml<span class="b"></span>n</div><div>9. l<span class="b"></span>pa</div><div>10. sl<span class="b"></span>šet</div><div>11. pel<span class="b"></span>něk</div><div>12. l<span class="b"></span>stí</div><div>13. m<span class="b"></span>š</div><div>14. m<span class="b"></span>dlo</div><div>15. m<span class="b"></span>nce</div><div>16. hm<span class="b"></span>z</div><div>17. zam<span class="b"></span>kat</div><div>18. m<span class="b"></span>sa</div><div>19. p<span class="b"></span>tel</div><div>20. netop<span class="b"></span>r</div><div>21. p<span class="b"></span>la</div><div>22. kop<span class="b"></span>to</div><div>23. p<span class="b"></span>vo</div><div>24. p<span class="b"></span>cha</div></div>
+<h3>B. Vyber správné slovo a podtrhni ho</h3>
+<ol class="q" start="1"><li>Kovář (bil / byl) kladivem do železa.</li><li>Včera jsme (bili / byli) v Praze na Hradě.</li><li>Před jídlem si musím (mít / mýt) ruce.</li><li>Chtěl bych (mít / mýt) vlastního psa.</li><li>Na Vyšehradě (bydlela / bidlela) podle pověsti kněžna Libuše.</li><li>Na půdě visel (netopír / netopýr) hlavou dolů.</li></ol>
+<h3>C. ⭐ Ke každému vyjmenovanému slovu napiš dvě příbuzná slova</h3>
+<table><tr><th>Vyjmenované slovo</th><th>Příbuzná slova</th></tr><tr><td class="mid">bydlet</td><td class="mid"></td></tr><tr><td class="mid">mýlit se</td><td class="mid"></td></tr><tr><td class="mid">slyšet</td><td class="mid"></td></tr><tr><td class="mid">pytel</td><td class="mid"></td></tr></table>
+<h2>🏙️ Čeština 2 – Vzory středního rodu</h2>
+<div class="tip">Střední rod: <b>to</b> město. Vzory: <b>město</b> (končí na -o), <b>moře</b> (na -e/-ě, 2. pád <i>bez moře</i>), <b>kuře</b> (na -e/-ě, 2. pád <i>bez kuřete</i> – přibude -et-), <b>stavení</b> (na -í). Moře × kuře rozlišíš podle 2. pádu.</div>
+<h3>A. Urči vzor (napiš 2. pád: bez …)</h3>
+<table><tr><th>Slovo</th><th>2. pád – bez …</th><th>Vzor</th></tr><tr><td>jablko</td><td></td><td></td></tr><tr><td>pole</td><td></td><td></td></tr><tr><td>slůně</td><td></td><td></td></tr><tr><td>náměstí</td><td></td><td></td></tr><tr><td>okno</td><td></td><td></td></tr><tr><td>srdce</td><td></td><td></td></tr><tr><td>kotě</td><td></td><td></td></tr><tr><td>nádraží</td><td></td><td></td></tr><tr><td>kolo</td><td></td><td></td></tr><tr><td>vejce</td><td></td><td></td></tr><tr><td>štěně</td><td></td><td></td></tr><tr><td>umění</td><td></td><td></td></tr></table>
+<h3>B. Najdi ve větách podstatná jména středního rodu, podtrhni je a nad ně napiš vzor</h3>
+<div class="box"><p>Z okna vidíme řeku Vltavu a celé město.</p><p>Na náměstí stojí stará radnice a malé kotě se tam hřeje na sluníčku.</p><p>U moře jsme stavěli z písku hrad a jedli kuře s bramborem.</p></div>
+<h2>🧩 Čeština 3 – Slovní druhy, podmět a přísudek</h2>
+<div class="legend">1 podstatná jména · 2 přídavná jména · 3 zájmena · 4 číslovky · 5 slovesa · 6 příslovce · 7 předložky · 8 spojky · 9 částice · 10 citoslovce</div>
+<h3>A. Nad každé slovo napiš číslo slovního druhu</h3>
+<div class="tip">„jsme … viděli“ je jedno sloveso – obě části označ 5.</div>
+<div class="box"><p>Ach, my jsme v Praze viděli dva krásné mosty.</p><p>Dnes jsme tiše poslouchali pověst o Libuši a Přemyslovi.</p></div>
+<h3>B. Podtrhni podmět jednou čarou a přísudek dvěma čarami</h3>
+<div class="tip">Nejdřív najdi přísudek (co se děje?), pak se zeptej <b>kdo, co</b> to dělá – to je podmět.</div>
+<ol class="q" start="1"><li>Mistr Hanuš sestrojil krásný orloj.</li><li>Na Karlově mostě stojí sochy světců.</li><li>Kněžna Libuše věštila slávu Prahy.</li><li>Turisté obdivují Pražský hrad.</li><li>⭐ Večer jsme se unavení vrátili domů. (Podmět není ve větě – napiš ho: <span class="bl"></span>)</li></ol>
+<h2>📖 Čeština 4 – Čtení: Mistr Hanuš a orloj</h2>
+<div class="reading"><b>Mistr Hanuš a orloj (pověst, převyprávěno)</b><br>Na Staroměstské radnici v Praze jsou zvláštní hodiny – orloj. Ukazují čas, pohyb Slunce a Měsíce a každou hodinu se v okénkách objeví apoštolové.<br>Podle pověsti orloj sestrojil mistr Hanuš. Pražští konšelé byli na orloj velmi pyšní a báli se, že mistr postaví podobné hodiny i v jiném městě. Proto ho dali oslepit.<br>Slepý mistr Hanuš se jednoho dne nechal dovést k orloji. Sáhl do stroje a orloj se zastavil. Dlouho ho nikdo nedokázal opravit. Mistr Hanuš brzy nato zemřel.</div>
+<ol class="q" start="1"><li>Kde v Praze orloj najdeš?<div class="line"></div></li><li>Co všechno orloj ukazuje? Napiš aspoň dvě věci.<div class="line"></div></li><li>Proč dali konšelé mistra Hanuše oslepit?<div class="line"></div></li><li>Co udělal slepý mistr Hanuš s orlojem?<div class="line"></div></li><li>⭐ Pověst není přesná historie. Jak se pověst liší od skutečné události? Napiš jednou větou.<div class="line"></div><div class="line"></div></li></ol>
+<h2>✍️ Čeština 5 – Diktát</h2>
+<div class="tip">Rodič čte pomalu po částech, každou část dvakrát. Dítě píše na linky, pak si text samo přečte a opraví. Nakonec zkontrolujte podle řešení.</div>
+<p class="text"><b>Diktát A (pondělí):</b> V Praze jsme byli na Hradě. Bydleli jsme u babičky blízko mlýna. Ráno jsme slyšeli, jak pod oknem pilně píská kos. Na mostě jsme viděli malou myš a bílého psa.</p>
+<p class="text"><b>Diktát B (pátek):</b> Netopýr celý den visel na půdě. Večer vyletěl a lovil hmyz. Pod lípou ležel pytel s listím. Kobyla mlsně přičichla k pytli a pak se napila z potoka.</p>
+<div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+<h2>💻 Online navíc</h2><p class="small"><b>Školákov</b> (externí web, ne ze školy; volně, bez přihlášení): <a href="https://skolakov.eu/cesky-jazyk-4-trida">Český jazyk 4. třída</a><br><b>Školní účet:</b> Umíme to (hrazeno školou), Google Classroom.</p>
+<div class="page"></div><div class="sol"><h1>Řešení (pro rodiče)</h1><h3>Čeština 1</h3><p><b>A.</b> 1. b<b>y</b>dlet, 2. b<b>í</b>lý, 3. kob<b>y</b>la, 4. b<b>ý</b>k, 5. b<b>i</b>tva, 6. ob<b>y</b>vatel, 7. l<b>y</b>že, 8. ml<b>ý</b>n, 9. l<b>í</b>pa, 10. sl<b>y</b>šet, 11. pel<b>y</b>něk, 12. l<b>i</b>stí, 13. m<b>y</b>š, 14. m<b>ý</b>dlo, 15. m<b>i</b>nce, 16. hm<b>y</b>z, 17. zam<b>y</b>kat, 18. m<b>í</b>sa, 19. p<b>y</b>tel, 20. netop<b>ý</b>r, 21. p<b>i</b>la, 22. kop<b>y</b>to, 23. p<b>i</b>vo, 24. p<b>ý</b>cha (záludná, nejsou vyjmenovaná: bílý, bitva, lípa, listí, mince, mísa, pila, pivo)</p><p><b>B.</b> 1. bil (tloukl) 2. byli (být) 3. mýt (umývat) 4. mít (vlastnit) 5. bydlela 6. netopýr</p><p><b>C.</b> např. bydlet – byt, obydlí, bydliště; mýlit se – omyl, mylný; slyšet – slyšitelný, neslyšný; pytel – pytlík, pytlovina</p><h3>Čeština 2</h3><p><b>A.</b> jablko – bez jablka – město; pole – bez pole – moře; slůně – bez slůněte – kuře; náměstí – bez náměstí – stavení; okno – bez okna – město; srdce – bez srdce – moře; kotě – bez kotěte – kuře; nádraží – bez nádraží – stavení; kolo – bez kola – město; vejce – bez vejce – moře; štěně – bez štěněte – kuře; umění – bez umění – stavení</p><p><b>B.</b> okna (město), město (město); náměstí (stavení), kotě (kuře), sluníčku (město); moře (moře), kuře (kuře). (řeka, radnice, hrad, písek nejsou středního rodu)</p><h3>Čeština 3</h3><p><b>A.</b> Ach(10) my(3) jsme(5) v(7) Praze(1) viděli(5) dva(4) krásné(2) mosty(1). / Dnes(6) jsme(5) tiše(6) poslouchali(5) pověst(1) o(7) Libuši(1) a(8) Přemyslovi(1). (jsme … viděli, jsme … poslouchali = vždy jedno sloveso)</p><p><b>B.</b> 1. mistr Hanuš – sestrojil 2. sochy – stojí 3. kněžna Libuše – věštila 4. turisté – obdivují 5. ⭐ podmět nevyjádřený <b>my</b> – přísudek <b>jsme se vrátili</b></p><h3>Čtení</h3><p>1. Na Staroměstské radnici (Staroměstské náměstí). 2. Čas, pohyb Slunce a Měsíce, každou hodinu apoštolové v okénkách. 3. Báli se, že postaví podobné hodiny i v jiném městě. 4. Sáhl do stroje a orloj zastavil. 5. ⭐ Např.: Pověst je vyprávění, ve kterém je část pravdy a část vymyšlená.</p><h3>Diktát</h3><p><b>A:</b> byli, bydleli, mlýna, slyšeli, pilně (i – není vyjmenované), píská, myš, bílého (í – není vyjmenované), viděli.</p><p><b>B:</b> Netopýr, visel, vyletěl, lovil, hmyz, lípou (í), pytel, listím (i), Kobyla, mlsně, přičichla, pytli, napila (i – od pít).</p></div>
+</body></html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><title>F – procvičování M (týden 30. 11. – 4. 12. 2026)</title><style>
+/* Procvičovací listy – jednotný styl. Neměnit per list; změny dělat jen zde. */
+@page { size: A4; margin: 14mm; }
+* { box-sizing: border-box; }
+body { font-family: 'Open Sans','Noto Sans','DejaVu Sans',sans-serif; font-size: 12.5pt; color: #222; line-height: 1.45; margin: 0; }
+a { color: #1f5fa8; text-decoration: none; }
+
+/* Hlavička */
+h1 { color: #1f5fa8; font-size: 26pt; margin: 0 0 4px; }
+.sub { color: #666; font-size: 10.5pt; margin-bottom: 10px; }
+.parent { background: #fffbea; border-left: 5px solid #e8b900; padding: 8px 12px; font-size: 11pt; margin: 8px 0 12px; }
+
+/* Oddíly */
+h2 { color: #1f5fa8; font-size: 17pt; margin: 18px 0 8px; padding-top: 2px; }
+h2.first { margin-top: 6px; }
+h3 { font-size: 13pt; margin: 14px 0 6px; }
+.tip { background: #f2f8f0; border-left: 4px solid #3a9a3a; padding: 5px 10px; font-size: 10.5pt; margin: 4px 0 8px; }
+.legend { border: 1px solid #bbb; border-radius: 8px; padding: 6px 12px; font-size: 10.5pt; margin: 4px 0 8px; }
+.box { border: 1px solid #bbb; border-radius: 8px; padding: 8px 12px; margin: 6px 0 10px; }
+.box p { margin: 4px 0 10px; line-height: 2.1; }
+.reading { border: 1px solid #bbb; border-radius: 8px; padding: 10px 14px; margin: 6px 0 10px; background: #fafafa; line-height: 1.6; }
+.small { font-size: 10.5pt; color: #444; }
+p.text { margin: 4px 0 8px; }
+
+/* Tabulky */
+table { border-collapse: collapse; width: 100%; margin: 4px 0 10px; }
+th, td { border: 1px solid #bbb; padding: 4px 8px; text-align: left; font-size: 11pt; vertical-align: top; }
+th { background: #f0f0f0; }
+td.tall { height: 70px; }
+td.mid { height: 34px; }
+
+/* Mřížky položek */
+.grid { display: grid; gap: 4px 16px; margin: 2px 0 8px; }
+.grid > div { padding: 3px 0; }
+.c1 { grid-template-columns: 1fr; }
+.c2 { grid-template-columns: repeat(2, 1fr); }
+.c3 { grid-template-columns: repeat(3, 1fr); }
+.c4 { grid-template-columns: repeat(4, 1fr); }
+.c5 { grid-template-columns: repeat(5, 1fr); }
+
+/* Místa k doplnění */
+.b, .bl, .bw { display: inline-block; border-bottom: 1.3px solid #333; height: 1em; }
+.b { min-width: 22px; }
+.bl { min-width: 60px; }
+.bw { min-width: 120px; }
+.line { border-bottom: 1px solid #999; height: 26px; }
+
+/* Otázky, výpočty, slovní úlohy */
+ol.q { padding-left: 22px; margin: 4px 0; }
+ol.q li { margin: 4px 0 8px; }
+.calc { display: grid; gap: 6px 16px; margin: 4px 0 10px; }
+.calc > div { height: 105px; }
+.wp { margin: 8px 0 12px; }
+.wp .l { color: #555; font-size: 11pt; }
+.space { width: 100%; }
+
+/* Řešení */
+.page { break-before: page; page-break-before: always; }
+.sol h1 { font-size: 20pt; }
+.sol h3 { color: #1f5fa8; margin: 12px 0 4px; }
+.sol p { margin: 2px 0; font-size: 10.5pt; }
+
+/* Stránkování: nadpisy a nápovědy nenechávat osamocené, bloky nedělit */
+h2, h3, .tip, .legend, .small { break-after: avoid; page-break-after: avoid; }
+table, .grid, .box, .reading, .wp, ol.q li, .calc, .parent, .sol p, .keep { break-inside: avoid; page-break-inside: avoid; }
+</style></head><body>
+<h1>Procvičování – F · Matematika 🔢</h1>
+<div class="sub">4. ročník · navazuje na čtvrtletní práci z M (23. 11.) a učivo z třídní knihy: příklady týdne s tématem Praha, geometrická tělesa, aritmetický průměr (ukázka 27. 11.)</div>
+<div class="parent"><b>Pro rodiče:</b> V pondělí 23. 11. proběhla čtvrtletní práce z matematiky. Teď je dobré dorovnat okruhy, které potřebují víc jistoty: <b>zaokrouhlování na desítky a stovky</b>, <b>písemné sčítání a odčítání se zkouškou</b> a <b>slovní úlohy</b> (zápis – výpočet – odpověď); k tomu násobilka a přednost násobení. Novinkou z pátku je <b>aritmetický průměr</b>. Nejvíc pomůže Matematika 1, 2 a 4. Stačí 20–30 minut denně. Řešení jsou na konci.</div>
+<h3>Plán</h3><table><tr><th style="width:32%">Den</th><th>Co procvičit</th></tr><tr><td>Po 30. 11.</td><td>Matematika 1 (zaokrouhlování), Matematika 3 A</td></tr><tr><td>Út 1. 12.</td><td>Matematika 2 (písemně se zkouškou)</td></tr><tr><td>St 2. 12. (divadlo)</td><td>jen Matematika 3 A nahlas – 5 minut</td></tr><tr><td>Čt 3. 12.</td><td>Matematika 4 (slovní úlohy), Matematika 3 B</td></tr><tr><td>Pá 4. 12.</td><td>Matematika 5 (průměr), Matematika 6 (tělesa, logika)</td></tr></table>
+<h2>🎯 Matematika 1 – Zaokrouhlování na desítky a stovky</h2>
+<div class="tip">Na <b>desítky</b> rozhoduje číslice <b>jednotek</b>, na <b>stovky</b> číslice <b>desítek</b>: 0, 1, 2, 3, 4 → dolů; 5, 6, 7, 8, 9 → nahoru. Kontrola: které „kulaté“ číslo je blíž na číselné ose?</div>
+<h3>A. Zaokrouhli</h3>
+<table><tr><th>Číslo</th><th>na desítky</th><th>na stovky</th></tr><tr><td>347</td><td></td><td></td></tr><tr><td>562</td><td></td><td></td></tr><tr><td>815</td><td></td><td></td></tr><tr><td>994</td><td></td><td></td></tr><tr><td>455</td><td></td><td></td></tr><tr><td>128</td><td></td><td></td></tr><tr><td>650</td><td></td><td></td></tr><tr><td>703</td><td></td><td></td></tr></table>
+<h3>B. Odhadni výsledek (zaokrouhli na stovky), pak vypočítej přesně</h3>
+<div class="grid c1"><div>386 + 213 ≈ <span class="bl"></span> + <span class="bl"></span> = <span class="bl"></span>    přesně: <span class="bl"></span></div><div>712 − 389 ≈ <span class="bl"></span> − <span class="bl"></span> = <span class="bl"></span>    přesně: <span class="bl"></span></div><div>448 + 351 ≈ <span class="bl"></span> + <span class="bl"></span> = <span class="bl"></span>    přesně: <span class="bl"></span></div></div>
+<h3>C. ⭐ Napiš všechna čísla, která se na desítky zaokrouhlí na 350</h3>
+<div class="grid c1"><div><span class="bw"></span> <span class="bw"></span> <span class="bw"></span> <span class="bw"></span> <span class="bw"></span></div><div><span class="bw"></span> <span class="bw"></span> <span class="bw"></span> <span class="bw"></span> <span class="bw"></span></div></div>
+<h2>✏️ Matematika 2 – Písemné sčítání a odčítání se zkouškou</h2>
+<div class="tip">Podepiš pod sebe: jednotky pod jednotky, desítky pod desítky, stovky pod stovky. Odčítání počítej doplňováním (7 a kolik je 12?). U každého příkladu udělej <b>zkoušku</b>: u sčítání odečti, u odčítání sečti výsledek a menšitel.</div>
+<div class="calc c3"><div>a) 458 + 367</div><div>b) 609 + 285</div><div>c) 174 + 539</div><div>d) 812 − 457</div><div>e) 700 − 368</div><div>f) 935 − 479</div></div>
+<h2>✖️ Matematika 3 – Násobilka, přednost operací, číselné řady</h2>
+<h3>A. Zpaměti (nahlas, na čas)</h3>
+<div class="grid c4"><div>7 · 8 = <span class="b"></span></div><div>6 · 9 = <span class="b"></span></div><div>56 : 7 = <span class="b"></span></div><div>72 : 8 = <span class="b"></span></div><div>9 · 4 = <span class="b"></span></div><div>63 : 9 = <span class="b"></span></div><div>8 · 8 = <span class="b"></span></div><div>42 : 6 = <span class="b"></span></div><div>7 · 7 = <span class="b"></span></div><div>54 : 9 = <span class="b"></span></div><div>6 · 8 = <span class="b"></span></div><div>81 : 9 = <span class="b"></span></div></div>
+<h3>B. Pozor na pořadí</h3>
+<div class="tip">Nejdřív závorka, pak násobení a dělení, nakonec sčítání a odčítání.</div>
+<div class="grid c2"><div>5 + 4 · 6 = <span class="bl"></span></div><div>(5 + 4) · 6 = <span class="bl"></span></div><div>30 − 3 · 7 = <span class="bl"></span></div><div>8 · 5 − 12 = <span class="bl"></span></div><div>48 : 6 + 9 = <span class="bl"></span></div><div>2 · (15 − 7) = <span class="bl"></span></div><div>100 − 9 · 9 = <span class="bl"></span></div><div>7 + 3 · 8 − 10 = <span class="bl"></span></div></div>
+<h3>C. Pokračuj v řadě</h3>
+<div class="grid c2"><div>120, 135, 150, <span class="bl"></span>, <span class="bl"></span></div><div>900, 875, 850, <span class="bl"></span>, <span class="bl"></span></div><div>3, 6, 12, <span class="bl"></span>, <span class="bl"></span></div><div>5, 8, 14, 23, <span class="bl"></span>, <span class="bl"></span></div></div>
+<h2>🧮 Matematika 4 – Slovní úlohy (výlet do Prahy)</h2>
+<div class="tip">1) Přečti dvakrát. 2) Zápis: co víme, na co se ptají. 3) Výpočet. 4) Odpověď celou větou. U úloh „o … více / méně“ a „dvakrát tolik“ si nejdřív spočítej mezivýsledek.</div>
+<div class="wp"><b>1.</b> Ve vlaku do Prahy jelo 348 cestujících. V Pardubicích jich 127 vystoupilo a 96 přistoupilo. Kolik cestujících jelo dál?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+<div class="wp"><b>2.</b> Vstupenka na rozhlednu stojí pro dítě 60 Kč a pro dospělého 150 Kč. Kolik zaplatí 2 dospělí a 3 děti?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+<div class="wp"><b>3.</b> V obchodě se suvenýry měli 9 krabic magnetek, v každé 8 kusů. Prodali 45 magnetek. Kolik jich zbylo?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+<div class="wp"><b>4.</b> Tramvaj má 3 vozy. Do každého vozu se vejde 85 lidí. Kolik lidí se vejde do celé tramvaje?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+<div class="wp"><b>5.</b> Jakub měl 500 Kč. Koupil pohled za 25 Kč a tričko s orlojem za 289 Kč. Kolik korun mu zbylo?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+<div class="wp"><b>6.</b> ⭐ U orloje napočítali v pondělí 240 návštěvníků, v úterý o 65 méně a ve středu dvakrát tolik jako v úterý. Kolik návštěvníků přišlo za tři dny?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+<h2>⚖️ Matematika 5 – Aritmetický průměr</h2>
+<div class="tip">Průměr: <b>sečti všechna čísla a součet vyděl tím, kolik jich je</b>. Např. 2, 4, 9 → 2 + 4 + 9 = 15, 15 : 3 = 5.</div>
+<h3>A. Vypočítej průměr</h3>
+<div class="grid c2"><div>4, 8 → <span class="bl"></span></div><div>3, 5, 7 → <span class="bl"></span></div><div>10, 20, 30, 40 → <span class="bl"></span></div><div>6, 9, 12 → <span class="bl"></span></div><div>15, 25 → <span class="bl"></span></div><div>2, 4, 6, 8, 10 → <span class="bl"></span></div></div>
+<div class="wp"><b>7.</b> Eva četla 4 dny knihu: 12, 15, 9 a 16 stran. Kolik stran přečetla průměrně za den?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+<div class="wp"><b>8.</b> Ráno bylo v pondělí 4 °C, v úterý 7 °C a ve středu 1 °C. Jaká byla průměrná ranní teplota?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+<h2>🧊 Matematika 6 – Tělesa a logika</h2>
+<h3>A. Spočítej na modelu nebo obrázku</h3>
+<table><tr><th>Těleso</th><th>vrcholy</th><th>hrany</th><th>stěny</th></tr><tr><td>krychle</td><td></td><td></td><td></td></tr><tr><td>kvádr</td><td></td><td></td><td></td></tr><tr><td>čtyřboký jehlan</td><td></td><td></td><td></td></tr><tr><td>trojboký hranol</td><td></td><td></td><td></td></tr></table>
+<h3>B. Jakému tělesu se podobá?</h3>
+<div class="grid c3"><div>míč – <span class="bw"></span></div><div>plechovka – <span class="bw"></span></div><div>hrací kostka – <span class="bw"></span></div><div>krabice od bot – <span class="bw"></span></div><div>kornout – <span class="bw"></span></div><div>pyramida – <span class="bw"></span></div></div>
+<h3>C. Logické úlohy</h3>
+<ol class="q" start="1"><li>Adam, Bára a Cyril stojí ve frontě na orloj. Bára není první ani poslední. Cyril stojí před Adamem. V jakém pořadí stojí?<div class="line"></div></li><li>Robot začne na čísle 5 a provede příkazy: ×3, −4, ×2, +10. Na jakém čísle skončí?<div class="line"></div></li></ol>
+<h2>💻 Online navíc</h2><p class="small"><b>Školákov</b> (externí web, ne ze školy; volně, bez přihlášení): <a href="https://skolakov.eu/matematika-3-trida">Matematika 3. třída</a><br><b>Školní účet:</b> Umíme to (hrazeno školou), Google Classroom.</p>
+<div class="page"></div><div class="sol"><h1>Řešení (pro rodiče)</h1><h3>Matematika 1</h3><p><b>A.</b> 347 → 350 / 300; 562 → 560 / 600; 815 → 820 / 800; 994 → 990 / 1000; 455 → 460 / 500; 128 → 130 / 100; 650 → 650 / 700; 703 → 700 / 700 (994 na stovky je 1000; 650 na stovky je 700 – rozhoduje 5 desítek)</p><p><b>B.</b> 386 + 213 ≈ 400 + 200 = 600, přesně 599; 712 − 389 ≈ 700 − 400 = 300, přesně 323; 448 + 351 ≈ 400 + 400 = 800, přesně 799</p><p><b>C.</b> 345, 346, 347, 348, 349, 350, 351, 352, 353, 354</p><h3>Matematika 2</h3><p>a) 825 (zkouška 825 − 367 = 458); b) 894 (zkouška 894 − 285 = 609); c) 713 (zkouška 713 − 539 = 174); d) 355 (zkouška 355 + 457 = 812); e) 332 (zkouška 332 + 368 = 700); f) 456 (zkouška 456 + 479 = 935)</p><h3>Matematika 3</h3><p><b>A.</b> 7 · 8 = 56, 6 · 9 = 54, 56 : 7 = 8, 72 : 8 = 9, 9 · 4 = 36, 63 : 9 = 7, 8 · 8 = 64, 42 : 6 = 7, 7 · 7 = 49, 54 : 9 = 6, 6 · 8 = 48, 81 : 9 = 9</p><p><b>B.</b> 5 + 4 · 6 = 29; (5 + 4) · 6 = 54; 30 − 3 · 7 = 9; 8 · 5 − 12 = 28; 48 : 6 + 9 = 17; 2 · (15 − 7) = 16; 100 − 9 · 9 = 19; 7 + 3 · 8 − 10 = 21 (u 5 + 4 · 6 nejdřív 4 · 6 = 24)</p><p><b>C.</b> 165, 180; 825, 800; 24, 48; 35, 50 (+15; −25; ×2; rozdíly 3, 6, 9, 12, 15)</p><h3>Matematika 4</h3><p>1. 348 − 127 + 96 = 317 – Dál jelo 317 cestujících.</p><p>2. 2 · 150 + 3 · 60 = 300 + 180 = 480 – Zaplatí 480 Kč.</p><p>3. 9 · 8 = 72, 72 − 45 = 27 – Zbylo 27 magnetek.</p><p>4. 85 · 3 = 255 – Vejde se 255 lidí.</p><p>5. 25 + 289 = 314, 500 − 314 = 186 – Zbylo mu 186 Kč.</p><p>6. ⭐ úterý 240 − 65 = 175, středa 2 · 175 = 350, celkem 240 + 175 + 350 = 765 – Přišlo 765 návštěvníků.</p><h3>Matematika 5</h3><p><b>A.</b> 4 + 8 = 12, 12 : 2 = 6; 3 + 5 + 7 = 15, 15 : 3 = 5; 10 + 20 + 30 + 40 = 100, 100 : 4 = 25; 6 + 9 + 12 = 27, 27 : 3 = 9; 15 + 25 = 40, 40 : 2 = 20; 2 + 4 + 6 + 8 + 10 = 30, 30 : 5 = 6</p><p>7. 12 + 15 + 9 + 16 = 52, 52 : 4 = 13 – Průměrně 13 stran za den.</p><p>8. 4 + 7 + 1 = 12, 12 : 3 = 4 – Průměrná teplota byla 4 °C.</p><h3>Matematika 6</h3><p><b>A.</b> krychle 8 – 12 – 6; kvádr 8 – 12 – 6; čtyřboký jehlan 5 – 8 – 5; trojboký hranol 6 – 9 – 5</p><p><b>B.</b> míč – koule; plechovka – válec; hrací kostka – krychle; krabice od bot – kvádr; kornout – kužel; pyramida – jehlan</p><p><b>C.</b> 1. Cyril, Bára, Adam (Bára je uprostřed, Cyril před Adamem). 2. 5 → 15 → 11 → 22 → 32</p></div>
+</body></html>

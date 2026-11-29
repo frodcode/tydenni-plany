@@ -1,0 +1,150 @@
+<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><title>F – úkolníček (Ne 29. 11. – So 5. 12. 2026)</title><style>
+/* Procvičovací listy – jednotný styl. Neměnit per list; změny dělat jen zde. */
+@page { size: A4; margin: 14mm; }
+* { box-sizing: border-box; }
+body { font-family: 'Open Sans','Noto Sans','DejaVu Sans',sans-serif; font-size: 12.5pt; color: #222; line-height: 1.45; margin: 0; }
+a { color: #1f5fa8; text-decoration: none; }
+
+/* Hlavička */
+h1 { color: #1f5fa8; font-size: 26pt; margin: 0 0 4px; }
+.sub { color: #666; font-size: 10.5pt; margin-bottom: 10px; }
+.parent { background: #fffbea; border-left: 5px solid #e8b900; padding: 8px 12px; font-size: 11pt; margin: 8px 0 12px; }
+
+/* Oddíly */
+h2 { color: #1f5fa8; font-size: 17pt; margin: 18px 0 8px; padding-top: 2px; }
+h2.first { margin-top: 6px; }
+h3 { font-size: 13pt; margin: 14px 0 6px; }
+.tip { background: #f2f8f0; border-left: 4px solid #3a9a3a; padding: 5px 10px; font-size: 10.5pt; margin: 4px 0 8px; }
+.legend { border: 1px solid #bbb; border-radius: 8px; padding: 6px 12px; font-size: 10.5pt; margin: 4px 0 8px; }
+.box { border: 1px solid #bbb; border-radius: 8px; padding: 8px 12px; margin: 6px 0 10px; }
+.box p { margin: 4px 0 10px; line-height: 2.1; }
+.reading { border: 1px solid #bbb; border-radius: 8px; padding: 10px 14px; margin: 6px 0 10px; background: #fafafa; line-height: 1.6; }
+.small { font-size: 10.5pt; color: #444; }
+p.text { margin: 4px 0 8px; }
+
+/* Tabulky */
+table { border-collapse: collapse; width: 100%; margin: 4px 0 10px; }
+th, td { border: 1px solid #bbb; padding: 4px 8px; text-align: left; font-size: 11pt; vertical-align: top; }
+th { background: #f0f0f0; }
+td.tall { height: 70px; }
+td.mid { height: 34px; }
+
+/* Mřížky položek */
+.grid { display: grid; gap: 4px 16px; margin: 2px 0 8px; }
+.grid > div { padding: 3px 0; }
+.c1 { grid-template-columns: 1fr; }
+.c2 { grid-template-columns: repeat(2, 1fr); }
+.c3 { grid-template-columns: repeat(3, 1fr); }
+.c4 { grid-template-columns: repeat(4, 1fr); }
+.c5 { grid-template-columns: repeat(5, 1fr); }
+
+/* Místa k doplnění */
+.b, .bl, .bw { display: inline-block; border-bottom: 1.3px solid #333; height: 1em; }
+.b { min-width: 22px; }
+.bl { min-width: 60px; }
+.bw { min-width: 120px; }
+.line { border-bottom: 1px solid #999; height: 26px; }
+
+/* Otázky, výpočty, slovní úlohy */
+ol.q { padding-left: 22px; margin: 4px 0; }
+ol.q li { margin: 4px 0 8px; }
+.calc { display: grid; gap: 6px 16px; margin: 4px 0 10px; }
+.calc > div { height: 105px; }
+.wp { margin: 8px 0 12px; }
+.wp .l { color: #555; font-size: 11pt; }
+.space { width: 100%; }
+
+/* Řešení */
+.page { break-before: page; page-break-before: always; }
+.sol h1 { font-size: 20pt; }
+.sol h3 { color: #1f5fa8; margin: 12px 0 4px; }
+.sol p { margin: 2px 0; font-size: 10.5pt; }
+
+/* Stránkování: nadpisy a nápovědy nenechávat osamocené, bloky nedělit */
+h2, h3, .tip, .legend, .small { break-after: avoid; page-break-after: avoid; }
+table, .grid, .box, .reading, .wp, ol.q li, .calc, .parent, .sol p, .keep { break-inside: avoid; page-break-inside: avoid; }
+</style></head><body>
+<h1>Úkolníček – F · 4. ročník 🗓️</h1>
+<div class="sub">Neděle 29. 11. – sobota 5. 12. 2026 · 3 krátké úkoly denně (asi 5–7 minut každý)</div>
+<div class="parent"><b>Pro rodiče:</b> Každý den tři krátké úkoly z různých témat probíraných ve škole. Splněný úkol si dítě odškrtne ☐. Témata, která potřebují víc jistoty, se opakují častěji. Řešení jsou na konci.</div>
+<h3>Plán</h3><table><tr><th style="width:32%">Den</th><th>Co procvičit</th></tr><tr><td>Neděle 29. 11.</td><td>M – Zaokrouhlování na desítky a stovky · M – Písemné sčítání a odčítání · ČJ – Podmět a přísudek</td></tr><tr><td>Pondělí 30. 11.</td><td>M – Slovní úlohy · AJ – Sloveso být · M – Násobilka a přednost operací</td></tr><tr><td>Úterý 1. 12.</td><td>M – Aritmetický průměr · ČJ – Vyjmenovaná slova po B, L, M, P · ČJ – Vzory středního rodu</td></tr><tr><td>Středa 2. 12.</td><td>AJ – Předmětná zájmena · AJ – Slovíčka: škola a věci denní potřeby · VL – Praha – památky</td></tr><tr><td>Čtvrtek 3. 12.</td><td>M – Zaokrouhlování na desítky a stovky · M – Písemné sčítání a odčítání · ČJ – Podmět a přísudek</td></tr><tr><td>Pátek 4. 12.</td><td>M – Slovní úlohy · AJ – Sloveso být · M – Násobilka a přednost operací</td></tr><tr><td>Sobota 5. 12.</td><td>M – Geometrická tělesa · ČJ – Slovní druhy · M – Aritmetický průměr</td></tr></table>
+<div class="keep">
+<h2>📅 Neděle 29. 11.</h2>
+<h3>☐ 1. Matematika – Zaokrouhlování na desítky a stovky</h3>
+<table><tr><th>Číslo</th><th>na desítky</th><th>na stovky</th></tr><tr><td>264</td><td></td><td></td></tr><tr><td>538</td><td></td><td></td></tr><tr><td>875</td><td></td><td></td></tr><tr><td>149</td><td></td><td></td></tr><tr><td>605</td><td></td><td></td></tr><tr><td>992</td><td></td><td></td></tr></table>
+<h3>☐ 2. Matematika – Písemné sčítání a odčítání</h3>
+<div class="tip">Pod sebe, u každého příkladu zkouška.</div>
+<div class="calc c4"><div>a) 367 + 458</div><div>b) 529 + 286</div><div>c) 804 − 367</div><div>d) 651 − 278</div></div>
+<h3>☐ 3. Čeština – Podmět a přísudek</h3>
+<div class="tip">Podmět jednou čarou, přísudek dvěma.</div>
+<ol class="q" start="1"><li>Starý most stojí přes řeku.</li><li>Na Petříně kvetou stromy.</li><li>Kněžna Libuše vyslala posly.</li><li>Turisté fotografují orloj.</li></ol>
+</div>
+<div class="keep">
+<h2>📅 Pondělí 30. 11.</h2>
+<h3>☐ 1. Matematika – Slovní úlohy</h3>
+<div class="wp"><b>1.</b> Knihovna měla 625 knih. Koupila 148 nových a 73 starých vyřadila. Kolik knih má teď?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+<div class="wp"><b>2.</b> Sešit stojí 18 Kč. Kolik zaplatíme za 4 sešity a pero za 25 Kč?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+<h3>☐ 2. Angličtina – Sloveso být</h3>
+<div class="grid c2"><div>He <span class="b"></span> in the gym.</div><div>I <span class="b"></span> at home.</div><div>They <span class="b"></span> my friends.</div><div>The pencil <span class="b"></span> red.</div><div>We <span class="b"></span> in class 4.</div><div>You <span class="b"></span> tall.</div><div>My mum <span class="b"></span> a teacher.</div><div>It <span class="b"></span> cold.</div></div>
+<h3>☐ 3. Matematika – Násobilka a přednost operací</h3>
+<div class="tip">Závorka → násobení a dělení → sčítání a odčítání.</div>
+<div class="grid c4"><div>8 · 7 = <span class="bl"></span></div><div>9 · 6 = <span class="bl"></span></div><div>64 : 8 = <span class="bl"></span></div><div>56 : 7 = <span class="bl"></span></div><div>6 · 4 + 5 = <span class="bl"></span></div><div>40 − 4 · 9 = <span class="bl"></span></div><div>(12 − 4) · 3 = <span class="bl"></span></div><div>72 : 9 + 6 = <span class="bl"></span></div></div>
+</div>
+<div class="keep">
+<h2>📅 Úterý 1. 12.</h2>
+<h3>☐ 1. Matematika – Aritmetický průměr</h3>
+<div class="tip">Sečti a vyděl počtem čísel.</div>
+<div class="grid c2"><div>3, 9 → průměr <span class="bl"></span></div><div>2, 6, 7 → průměr <span class="bl"></span></div><div>10, 15, 20 → průměr <span class="bl"></span></div><div>1, 3, 5, 7 → průměr <span class="bl"></span></div></div>
+<h3>☐ 2. Čeština – Vyjmenovaná slova po B, L, M, P</h3>
+<div class="tip">Pozor, některá slova vyjmenovaná nejsou.</div>
+<div class="grid c4"><div>ob<span class="b"></span>vák</div><div>b<span class="b"></span>strý</div><div>pl<span class="b"></span>n</div><div>l<span class="b"></span>ko</div><div>ml<span class="b"></span>nek</div><div>l<span class="b"></span>mona</div><div>m<span class="b"></span>slivec</div><div>m<span class="b"></span>ska</div><div>p<span class="b"></span>šný</div><div>p<span class="b"></span>sek</div><div>p<span class="b"></span>tlák</div><div>b<span class="b"></span>č</div></div>
+<h3>☐ 3. Čeština – Vzory středního rodu</h3>
+<div class="tip">Pomůže 2. pád: bez moře × bez kuřete.</div>
+<div class="grid c5"><div>kladivo – <span class="bw"></span></div><div>hřiště – <span class="bw"></span></div><div>tele – <span class="bw"></span></div><div>nádraží – <span class="bw"></span></div><div>auto – <span class="bw"></span></div><div>slunce – <span class="bw"></span></div><div>prasátko – <span class="bw"></span></div><div>kuře – <span class="bw"></span></div><div>listí – <span class="bw"></span></div><div>moře – <span class="bw"></span></div></div>
+</div>
+<div class="keep">
+<h2>📅 Středa 2. 12.</h2>
+<h3>☐ 1. Angličtina – Předmětná zájmena</h3>
+<div class="grid c2"><div>Listen to <span class="bl"></span> ! (I)</div><div>I can see <span class="bl"></span> . (they)</div><div>Give <span class="bl"></span> the ball. (he)</div><div>We like <span class="bl"></span> . (she)</div><div>Wait for <span class="bl"></span> ! (we)</div><div>Where is my bag? I can't find <span class="bl"></span> .</div></div>
+<h3>☐ 2. Angličtina – Slovíčka: škola a věci denní potřeby</h3>
+<table><tr><th>English</th><th>Česky</th><th>Česky</th><th>English</th></tr><tr><td>a calendar</td><td></td><td>ořezávátko</td><td></td></tr><tr><td>a coin</td><td></td><td>přestávka</td><td></td></tr><tr><td>a newspaper</td><td></td><td>hřiště</td><td></td></tr><tr><td>a lamp</td><td></td><td>domácí úkol</td><td></td></tr></table>
+<h3>☐ 3. Vlastivěda – Praha – památky</h3>
+<ol class="q" start="1"><li>Praha leží na řece <span class="bw"></span> .</li><li>Sídlem prezidenta je <span class="bw"></span> .</li><li>Karlův most dal postavit <span class="bw"></span> .</li><li>Orloj je na <span class="bw"></span> radnici.</li><li>Na Vyšehradě podle pověsti sídlila <span class="bw"></span> .</li><li>Nápis „Národ sobě“ je na <span class="bw"></span> .</li></ol>
+</div>
+<div class="keep">
+<h2>📅 Čtvrtek 3. 12.</h2>
+<h3>☐ 1. Matematika – Zaokrouhlování na desítky a stovky</h3>
+<div class="tip">Odhadni (zaokrouhli obě čísla na stovky), pak vypočítej přesně.</div>
+<div class="grid c1"><div>371 + 446 ≈ <span class="bl"></span> + <span class="bl"></span> = <span class="bl"></span>    přesně <span class="bl"></span></div><div>829 + 754 ≈ <span class="bl"></span> + <span class="bl"></span> = <span class="bl"></span>    přesně <span class="bl"></span></div><div>958 − 215 ≈ <span class="bl"></span> − <span class="bl"></span> = <span class="bl"></span>    přesně <span class="bl"></span></div></div>
+<h3>☐ 2. Matematika – Písemné sčítání a odčítání</h3>
+<div class="tip">Pozor na odčítání přes nulu. Zkoušku piš vedle.</div>
+<div class="calc c4"><div>a) 476 + 389</div><div>b) 258 + 647</div><div>c) 900 − 456</div><div>d) 723 − 584</div></div>
+<h3>☐ 3. Čeština – Podmět a přísudek</h3>
+<div class="tip">Když podmět ve větě není, napiš ho do závorky.</div>
+<ol class="q" start="1"><li>Včera jsme navštívili muzeum. ( <span class="bw"></span> )</li><li>Ptáci odlétají na jih. ( <span class="bw"></span> )</li><li>Maminka a táta vaří oběd. ( <span class="bw"></span> )</li><li>Zítra pojedu k babičce. ( <span class="bw"></span> )</li></ol>
+</div>
+<div class="keep">
+<h2>📅 Pátek 4. 12.</h2>
+<h3>☐ 1. Matematika – Slovní úlohy</h3>
+<div class="wp"><b>1.</b> Na výletě ušel Ondra 7 km, Lucie o 3 km více. Kolik km ušli dohromady?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+<div class="wp"><b>2.</b> Ve třech třídách je 24, 27 a 25 žáků. Kolik žáků chybí do 100?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+<h3>☐ 2. Angličtina – Sloveso být</h3>
+<div class="tip">Napiš zápor a otázku.</div>
+<ol class="q" start="1"><li>He is in the library.<div class="line"></div></li><li>We are hungry.<div class="line"></div></li><li>It is my key.<div class="line"></div></li></ol>
+<h3>☐ 3. Matematika – Násobilka a přednost operací</h3>
+<div class="tip">Závorka → násobení a dělení → sčítání a odčítání.</div>
+<div class="grid c4"><div>7 · 9 = <span class="bl"></span></div><div>8 · 6 = <span class="bl"></span></div><div>48 : 6 = <span class="bl"></span></div><div>81 : 9 = <span class="bl"></span></div><div>3 + 7 · 7 = <span class="bl"></span></div><div>(20 − 13) · 8 = <span class="bl"></span></div><div>63 : 7 − 2 = <span class="bl"></span></div><div>5 · 8 − 3 · 6 = <span class="bl"></span></div></div>
+</div>
+<div class="keep">
+<h2>📅 Sobota 5. 12.</h2>
+<h3>☐ 1. Matematika – Geometrická tělesa</h3>
+<ol class="q" start="1"><li>Kolik stěn má krychle? <span class="bl"></span>  Jaký tvar má každá stěna? <span class="bw"></span></li><li>Kolik vrcholů má kvádr? <span class="bl"></span>  Kolik hran? <span class="bl"></span></li><li>Které těleso se kutálí a nemá žádný vrchol? <span class="bw"></span></li><li>Najdi doma 3 předměty tvaru kvádru a napiš je: <span class="bw"></span>, <span class="bw"></span>, <span class="bw"></span></li></ol>
+<h3>☐ 2. Čeština – Slovní druhy</h3>
+<div class="tip">Nad slova napiš číslo slovního druhu (1–10).</div>
+<div class="box"><p>Ve čtvrtek jsme viděli tři veliké lodě.</p><p>Hurá, máma nám upekla dobrý koláč.</p></div>
+<h3>☐ 3. Matematika – Aritmetický průměr</h3>
+<div class="grid c2"><div>6, 8, 10 → průměr <span class="bl"></span></div><div>20, 30, 40, 50 → průměr <span class="bl"></span></div></div>
+<div class="wp"><b>3.</b> Tři kamarádi nasbírali 14, 9 a 16 kaštanů. Kolik kaštanů měli průměrně?<div class="l">Výpočet:</div><div class="line"></div><div class="l">Odpověď:</div><div class="line"></div></div>
+</div>
+<div class="page"></div><div class="sol"><h1>Řešení (pro rodiče)</h1><h3>Neděle 29. 11.</h3><p><b>1.</b> 264 → 260 / 300; 538 → 540 / 500; 875 → 880 / 900; 149 → 150 / 100; 605 → 610 / 600; 992 → 990 / 1000</p><p><b>2.</b> 367 + 458 = 825 (zkouška 825 − 458 = 367); 529 + 286 = 815 (zkouška 815 − 286 = 529); 804 − 367 = 437 (zkouška 437 + 367 = 804); 651 − 278 = 373 (zkouška 373 + 278 = 651)</p><p><b>3.</b> most – stojí; stromy – kvetou; kněžna Libuše – vyslala; turisté – fotografují</p><h3>Pondělí 30. 11.</h3><p><b>1.</b> 1. 625 + 148 − 73 = 700 – Má 700 knih. 2. 4 · 18 = 72, 72 + 25 = 97 – Zaplatíme 97 Kč.</p><p><b>2.</b> is, am, are, is, are, are, is, is</p><p><b>3.</b> 8 · 7 = 56, 9 · 6 = 54, 64 : 8 = 8, 56 : 7 = 8, 6 · 4 + 5 = 29, 40 − 4 · 9 = 4, (12 − 4) · 3 = 24, 72 : 9 + 6 = 14</p><h3>Úterý 1. 12.</h3><p><b>1.</b> 3 + 9 = 12, : 2 = 6; 2 + 6 + 7 = 15, : 3 = 5; 10 + 15 + 20 = 45, : 3 = 15; 1 + 3 + 5 + 7 = 16, : 4 = 4</p><p><b>2.</b> ob<b>ý</b>vák, b<b>y</b>strý, pl<b>y</b>n, l<b>ý</b>ko, ml<b>ý</b>nek, l<b>i</b>mona, m<b>y</b>slivec, m<b>i</b>ska, p<b>y</b>šný, p<b>í</b>sek, p<b>y</b>tlák, b<b>i</b>č (limona, miska, písek, bič nejsou vyjmenovaná)</p><p><b>3.</b> kladivo – město, hřiště – moře, tele – kuře, nádraží – stavení, auto – město, slunce – moře, prasátko – město, kuře – kuře, listí – stavení, moře – moře</p><h3>Středa 2. 12.</h3><p><b>1.</b> me, them, him, her, us, it</p><p><b>2.</b> kalendář, mince, noviny, lampa; a sharpener, break, playground, homework</p><p><b>3.</b> Vltavě; Pražský hrad; Karel IV.; Staroměstské; kněžna Libuše; Národním divadle</p><h3>Čtvrtek 3. 12.</h3><p><b>1.</b> 371 + 446 ≈ 400 + 400 = 800, přesně 817; 829 + 754 ≈ 800 + 800 = 1600, přesně 1583; 958 − 215 ≈ 1000 − 200 = 800, přesně 743</p><p><b>2.</b> 476 + 389 = 865 (zkouška 865 − 389 = 476); 258 + 647 = 905 (zkouška 905 − 647 = 258); 900 − 456 = 444 (zkouška 444 + 456 = 900); 723 − 584 = 139 (zkouška 139 + 584 = 723)</p><p><b>3.</b> (my) – jsme navštívili; ptáci – odlétají; maminka a táta (několikanásobný) – vaří; (já) – pojedu</p><h3>Pátek 4. 12.</h3><p><b>1.</b> 1. 7 + 3 = 10, 7 + 10 = 17 – Ušli 17 km. 2. 24 + 27 + 25 = 76, 100 − 76 = 24 – Chybí 24 žáků.</p><p><b>2.</b> He isn't in the library. Is he in the library? / We aren't hungry. Are we hungry? / It isn't my key. Is it my key?</p><p><b>3.</b> 7 · 9 = 63, 8 · 6 = 48, 48 : 6 = 8, 81 : 9 = 9, 3 + 7 · 7 = 52, (20 − 13) · 8 = 56, 63 : 7 − 2 = 7, 5 · 8 − 3 · 6 = 22</p><h3>Sobota 5. 12.</h3><p><b>1.</b> 6 stěn, čtverec; 8 vrcholů, 12 hran; koule; např. krabice, kniha, cihla</p><p><b>2.</b> Ve(7) čtvrtek(1) jsme viděli(5) tři(4) veliké(2) lodě(1). Hurá(10) máma(1) nám(3) upekla(5) dobrý(2) koláč(1).</p><p><b>3.</b> 24 : 3 = 8; 140 : 4 = 35; 3. 14 + 9 + 16 = 39, 39 : 3 = 13 – Průměrně 13 kaštanů.</p></div>
+</body></html>

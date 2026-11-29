@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><title>B – procvičování PRV (týden 30. 11. – 4. 12. 2026)</title><style>
+/* Procvičovací listy – jednotný styl. Neměnit per list; změny dělat jen zde. */
+@page { size: A4; margin: 14mm; }
+* { box-sizing: border-box; }
+body { font-family: 'Open Sans','Noto Sans','DejaVu Sans',sans-serif; font-size: 12.5pt; color: #222; line-height: 1.45; margin: 0; }
+a { color: #1f5fa8; text-decoration: none; }
+
+/* Hlavička */
+h1 { color: #1f5fa8; font-size: 26pt; margin: 0 0 4px; }
+.sub { color: #666; font-size: 10.5pt; margin-bottom: 10px; }
+.parent { background: #fffbea; border-left: 5px solid #e8b900; padding: 8px 12px; font-size: 11pt; margin: 8px 0 12px; }
+
+/* Oddíly */
+h2 { color: #1f5fa8; font-size: 17pt; margin: 18px 0 8px; padding-top: 2px; }
+h2.first { margin-top: 6px; }
+h3 { font-size: 13pt; margin: 14px 0 6px; }
+.tip { background: #f2f8f0; border-left: 4px solid #3a9a3a; padding: 5px 10px; font-size: 10.5pt; margin: 4px 0 8px; }
+.legend { border: 1px solid #bbb; border-radius: 8px; padding: 6px 12px; font-size: 10.5pt; margin: 4px 0 8px; }
+.box { border: 1px solid #bbb; border-radius: 8px; padding: 8px 12px; margin: 6px 0 10px; }
+.box p { margin: 4px 0 10px; line-height: 2.1; }
+.reading { border: 1px solid #bbb; border-radius: 8px; padding: 10px 14px; margin: 6px 0 10px; background: #fafafa; line-height: 1.6; }
+.small { font-size: 10.5pt; color: #444; }
+p.text { margin: 4px 0 8px; }
+
+/* Tabulky */
+table { border-collapse: collapse; width: 100%; margin: 4px 0 10px; }
+th, td { border: 1px solid #bbb; padding: 4px 8px; text-align: left; font-size: 11pt; vertical-align: top; }
+th { background: #f0f0f0; }
+td.tall { height: 70px; }
+td.mid { height: 34px; }
+
+/* Mřížky položek */
+.grid { display: grid; gap: 4px 16px; margin: 2px 0 8px; }
+.grid > div { padding: 3px 0; }
+.c1 { grid-template-columns: 1fr; }
+.c2 { grid-template-columns: repeat(2, 1fr); }
+.c3 { grid-template-columns: repeat(3, 1fr); }
+.c4 { grid-template-columns: repeat(4, 1fr); }
+.c5 { grid-template-columns: repeat(5, 1fr); }
+
+/* Místa k doplnění */
+.b, .bl, .bw { display: inline-block; border-bottom: 1.3px solid #333; height: 1em; }
+.b { min-width: 22px; }
+.bl { min-width: 60px; }
+.bw { min-width: 120px; }
+.line { border-bottom: 1px solid #999; height: 26px; }
+
+/* Otázky, výpočty, slovní úlohy */
+ol.q { padding-left: 22px; margin: 4px 0; }
+ol.q li { margin: 4px 0 8px; }
+.calc { display: grid; gap: 6px 16px; margin: 4px 0 10px; }
+.calc > div { height: 105px; }
+.wp { margin: 8px 0 12px; }
+.wp .l { color: #555; font-size: 11pt; }
+.space { width: 100%; }
+
+/* Řešení */
+.page { break-before: page; page-break-before: always; }
+.sol h1 { font-size: 20pt; }
+.sol h3 { color: #1f5fa8; margin: 12px 0 4px; }
+.sol p { margin: 2px 0; font-size: 10.5pt; }
+
+/* Stránkování: nadpisy a nápovědy nenechávat osamocené, bloky nedělit */
+h2, h3, .tip, .legend, .small { break-after: avoid; page-break-after: avoid; }
+table, .grid, .box, .reading, .wp, ol.q li, .calc, .parent, .sol p, .keep { break-inside: avoid; page-break-inside: avoid; }
+</style></head><body>
+<h1>Procvičování – B · Prvouka 🦕</h1>
+<div class="sub">2. ročník · podle třídní knihy: vývoj života na Zemi – koláž od prahor po čtvrtohory</div>
+<div class="parent"><b>Pro rodiče:</b> Ve škole děti tvořily <b>koláž o vývoji života na Zemi</b> – od prahor po čtvrtohory. Na listu je krátký text, otázky a časová osa. Názvy období stačí poznat a seřadit. Stačí 10–15 minut denně. Řešení jsou na konci.</div>
+<h3>Plán</h3><table><tr><th style="width:32%">Den</th><th>Co procvičit</th></tr><tr><td>Po 30. 11.</td><td>Prvouka 1 (čtení s rodičem)</td></tr><tr><td>Út 1. 12.</td><td>Prvouka 1 otázky</td></tr><tr><td>St 2. 12. (divadlo)</td><td>–</td></tr><tr><td>Čt 3. 12.</td><td>Prvouka 2 (časová osa)</td></tr><tr><td>Pá 4. 12.</td><td>Prvouka 3 (spoj, kreslení)</td></tr></table>
+<h2>🌍 Prvouka 1 – Jak se vyvíjel život</h2>
+<div class="reading"><b>Od bakterií po člověka</b><br><b>Prahory:</b> Na Zemi žily jen drobné bakterie a sinice ve vodě.<br><b>Starohory:</b> V moři žily řasy a měkcí živočichové podobní medúzám.<br><b>Prvohory:</b> V mořích žili trilobiti a první ryby. Život přešel na souš. Rostly obří přesličky, plavuně a kapradiny – z nich vzniklo uhlí. Objevili se obojživelníci a první plazi.<br><b>Druhohory:</b> Vládli dinosauři. Objevili se první ptáci a malí savci. Na konci druhohor dinosauři vymřeli.<br><b>Třetihory:</b> Rozšířili se savci a ptáci.<br><b>Čtvrtohory:</b> Přišly doby ledové, žili mamuti a srstnatí nosorožci. Objevil se člověk. Čtvrtohory trvají dodnes.</div>
+<ol class="q" start="1"><li>Co žilo na Zemi v prahorách?<div class="line"></div></li><li>Ve kterém období žili dinosauři?<div class="line"></div></li><li>Z čeho vzniklo uhlí?<div class="line"></div></li><li>Které zvíře se srstí žilo v době ledové?<div class="line"></div></li><li>Ve kterém období žijeme my?<div class="line"></div></li></ol>
+<h2>📅 Prvouka 2 – Časová osa</h2>
+<h3>Seřaď období od nejstaršího (1) po dnešek (6)</h3>
+<table><tr><th>Pořadí</th><th>Období</th></tr><tr><td></td><td>druhohory</td></tr><tr><td></td><td>prahory</td></tr><tr><td></td><td>čtvrtohory</td></tr><tr><td></td><td>prvohory</td></tr><tr><td></td><td>třetihory</td></tr><tr><td></td><td>starohory</td></tr></table>
+<h2>🦖 Prvouka 3 – Kdo žil kdy?</h2>
+<h3>A. Napiš období (prvohory, druhohory, čtvrtohory)</h3>
+<table><tr><th>Živočich</th><th>Období</th></tr><tr><td class="mid">dinosaurus</td><td class="mid"></td></tr><tr><td class="mid">trilobit</td><td class="mid"></td></tr><tr><td class="mid">mamut</td><td class="mid"></td></tr><tr><td class="mid">člověk</td><td class="mid"></td></tr></table>
+<h3>B. Nakresli dinosaura nebo mamuta</h3>
+<div class="space" style="height:200px"></div>
+<h2>💻 Online navíc</h2><p class="small"><b>Školákov</b> (externí web, ne ze školy; volně, bez přihlášení): <a href="https://skolakov.eu/prvouka-2-trida">Prvouka 2. třída</a><br><b>Školní účet:</b> Umíme to (hrazeno školou), Google Classroom.</p>
+<div class="page"></div><div class="sol"><h1>Řešení (pro rodiče)</h1><h3>Prvouka 1</h3><p>1. Bakterie a sinice. 2. V druhohorách. 3. Z přesliček, plavuní a kapradin z prvohor. 4. Mamut (nebo srstnatý nosorožec). 5. Ve čtvrtohorách.</p><h3>Prvouka 2</h3><p>1. prahory, 2. starohory, 3. prvohory, 4. druhohory, 5. třetihory, 6. čtvrtohory (v tabulce: 4, 1, 6, 3, 5, 2)</p><h3>Prvouka 3</h3><p>dinosaurus – druhohory, trilobit – prvohory, mamut – čtvrtohory, člověk – čtvrtohory</p></div>
+</body></html>
