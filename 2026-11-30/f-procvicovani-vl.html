@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><title>F – procvičování VL (týden 30. 11. – 4. 12. 2026)</title><style>
+/* Procvičovací listy – jednotný styl. Neměnit per list; změny dělat jen zde. */
+@page { size: A4; margin: 14mm; }
+* { box-sizing: border-box; }
+body { font-family: 'Open Sans','Noto Sans','DejaVu Sans',sans-serif; font-size: 12.5pt; color: #222; line-height: 1.45; margin: 0; }
+a { color: #1f5fa8; text-decoration: none; }
+
+/* Hlavička */
+h1 { color: #1f5fa8; font-size: 26pt; margin: 0 0 4px; }
+.sub { color: #666; font-size: 10.5pt; margin-bottom: 10px; }
+.parent { background: #fffbea; border-left: 5px solid #e8b900; padding: 8px 12px; font-size: 11pt; margin: 8px 0 12px; }
+
+/* Oddíly */
+h2 { color: #1f5fa8; font-size: 17pt; margin: 18px 0 8px; padding-top: 2px; }
+h2.first { margin-top: 6px; }
+h3 { font-size: 13pt; margin: 14px 0 6px; }
+.tip { background: #f2f8f0; border-left: 4px solid #3a9a3a; padding: 5px 10px; font-size: 10.5pt; margin: 4px 0 8px; }
+.legend { border: 1px solid #bbb; border-radius: 8px; padding: 6px 12px; font-size: 10.5pt; margin: 4px 0 8px; }
+.box { border: 1px solid #bbb; border-radius: 8px; padding: 8px 12px; margin: 6px 0 10px; }
+.box p { margin: 4px 0 10px; line-height: 2.1; }
+.reading { border: 1px solid #bbb; border-radius: 8px; padding: 10px 14px; margin: 6px 0 10px; background: #fafafa; line-height: 1.6; }
+.small { font-size: 10.5pt; color: #444; }
+p.text { margin: 4px 0 8px; }
+
+/* Tabulky */
+table { border-collapse: collapse; width: 100%; margin: 4px 0 10px; }
+th, td { border: 1px solid #bbb; padding: 4px 8px; text-align: left; font-size: 11pt; vertical-align: top; }
+th { background: #f0f0f0; }
+td.tall { height: 70px; }
+td.mid { height: 34px; }
+
+/* Mřížky položek */
+.grid { display: grid; gap: 4px 16px; margin: 2px 0 8px; }
+.grid > div { padding: 3px 0; }
+.c1 { grid-template-columns: 1fr; }
+.c2 { grid-template-columns: repeat(2, 1fr); }
+.c3 { grid-template-columns: repeat(3, 1fr); }
+.c4 { grid-template-columns: repeat(4, 1fr); }
+.c5 { grid-template-columns: repeat(5, 1fr); }
+
+/* Místa k doplnění */
+.b, .bl, .bw { display: inline-block; border-bottom: 1.3px solid #333; height: 1em; }
+.b { min-width: 22px; }
+.bl { min-width: 60px; }
+.bw { min-width: 120px; }
+.line { border-bottom: 1px solid #999; height: 26px; }
+
+/* Otázky, výpočty, slovní úlohy */
+ol.q { padding-left: 22px; margin: 4px 0; }
+ol.q li { margin: 4px 0 8px; }
+.calc { display: grid; gap: 6px 16px; margin: 4px 0 10px; }
+.calc > div { height: 105px; }
+.wp { margin: 8px 0 12px; }
+.wp .l { color: #555; font-size: 11pt; }
+.space { width: 100%; }
+
+/* QR odkazy na interaktivní aplikace u cvičení */
+.ex { display: flow-root; }
+.qrs { float: right; display: flex; gap: 6px; margin: 2px 0 6px 12px; break-inside: avoid; page-break-inside: avoid; }
+.qr { display: block; width: 23mm; text-align: center; color: #1f5fa8; font-size: 7.5pt; line-height: 1.2; }
+.qr svg { display: block; width: 23mm; height: 23mm; }
+.qr span { display: block; margin-top: 1px; }
+
+/* Řešení */
+.page { break-before: page; page-break-before: always; }
+.sol h1 { font-size: 20pt; }
+.sol h3 { color: #1f5fa8; margin: 12px 0 4px; }
+.sol p { margin: 2px 0; font-size: 10.5pt; }
+
+/* Stránkování: nadpisy a nápovědy nenechávat osamocené, bloky nedělit */
+h2, h3, .tip, .legend, .small { break-after: avoid; page-break-after: avoid; }
+table, .grid, .box, .reading, .wp, ol.q li, .calc, .parent, .sol p, .keep { break-inside: avoid; page-break-inside: avoid; }
+</style></head><body>
+<h1>Procvičování – F · Vlastivěda 🏰</h1>
+<div class="sub">4. ročník · podle třídní knihy 1. 12.: nové téma Řemesla a povolání, finanční gramotnost, směnný obchod napříč historií</div>
+<div class="parent"><b>Pro rodiče:</b> V úterý 1. 12. začalo nové téma <b>Řemesla a povolání</b> spolu s <b>finanční gramotností</b>: směnný obchod v historii a povolání v dávných dobách. List shrnuje jednoduchá a jistá fakta – od výměny zboží přes mince až po dnešní placení. Interaktivní stránka k tomuto tématu zatím není. Stačí 15–20 minut denně. Řešení jsou na konci.</div>
+<h3>Plán</h3><table><tr><th style="width:32%">Den</th><th>Co procvičit</th></tr><tr><td>Po 7. 12.</td><td>Vlastivěda 1 A (čtení, otázky)</td></tr><tr><td>Út 8. 12.</td><td>Vlastivěda 1 B (doplňovačka)</td></tr><tr><td>St 9. 12.</td><td>Vlastivěda 2 (řemesla a povolání)</td></tr><tr><td>Čt 10. 12.</td><td>Vlastivěda 3 (časová osa)</td></tr><tr><td>Pá 11. 12.</td><td>Vlastivěda 4 ⭐ + zopakovat ústně</td></tr></table>
+<h2>🪙 Vlastivěda 1 – Od výměny k penězům</h2>
+<div class="reading"><b>Jak lidé platili</b><br>Dávno lidé neměli peníze. Když něco potřebovali, vyměnili to za jinou věc. Zemědělec dal hrnčíři obilí a dostal za něj hrnec. Takové výměně říkáme <b>směnný obchod</b>.<br>Výměna ale nebyla vždy snadná. Hrnčíř třeba obilí zrovna nepotřeboval. Proto lidé začali platit věcmi, které chtěl každý – například <b>dobytkem</b>, <b>solí</b> nebo kousky <b>kovu</b>.<br>Později se začaly razit <b>mince</b>. V českých zemích se od roku 1300, za krále Václava II., razil stříbrný <b>pražský groš</b>. Mnohem později se objevily papírové peníze – <b>bankovky</b>.<br>Dnes u nás platíme <b>korunou českou</b>. Kromě mincí a bankovek lidé často platí <b>platební kartou</b> nebo mobilem. Peníze si můžeme uložit v <b>bance</b>.</div>
+<h3>A. Odpověz podle textu</h3>
+<ol class="q" start="1"><li>Co je směnný obchod?<div class="line"></div></li><li>Proč nebyla výměna vždy snadná?<div class="line"></div></li><li>Čím lidé platili, než vznikly mince? Napiš dvě věci.<div class="line"></div></li><li>Jak se jmenovala stříbrná mince, která se u nás razila od roku 1300?<div class="line"></div></li><li>Čím můžeme platit dnes? Napiš tři způsoby.<div class="line"></div></li></ol>
+<h3>B. Doplň slova z nabídky: groš · výměna · korunou · bance · solí</h3>
+<div class="grid c1"><div>Směnný obchod je <span class="bw"></span> zboží za zboží.</div><div>Dříve se platilo i dobytkem nebo <span class="bw"></span>.</div><div>Za Václava II. se razil pražský <span class="bw"></span>.</div><div>Dnes platíme v Česku <span class="bw"></span> českou.</div><div>Peníze si můžeme uložit v <span class="bw"></span>.</div></div>
+<h2>🔨 Vlastivěda 2 – Řemesla a povolání</h2>
+<div class="tip">Řemeslník vyrábí věci vlastníma rukama a nástroji. Řemeslu se dříve učil u mistra jako učeň.</div>
+<h3>A. Spoj řemeslníka s tím, co vyrábí (napiš písmeno)</h3>
+<table><tr><th>Řemeslník</th><th>Písmeno</th><th>Co vyrábí</th></tr><tr><td>kovář</td><td></td><td>a) chléb a pečivo</td></tr><tr><td>hrnčíř</td><td></td><td>b) podkovy a nářadí ze železa</td></tr><tr><td>švec</td><td></td><td>c) sudy a kádě ze dřeva</td></tr><tr><td>pekař</td><td></td><td>d) hrnce a misky z hlíny</td></tr><tr><td>tkadlec</td><td></td><td>e) boty</td></tr><tr><td>bednář</td><td></td><td>f) látky na tkalcovském stavu</td></tr></table>
+<h3>B. Napiš, kde pracuje (v nemocnici, ve škole, v obchodě, na poště)</h3>
+<div class="grid c2"><div>lékař – <span class="bw"></span></div><div>učitelka – <span class="bw"></span></div><div>prodavač – <span class="bw"></span></div><div>pošťák – <span class="bw"></span></div></div>
+<h3>C. ⭐ Jaké povolání bys chtěl dělat? Napiš proč.</h3>
+<ol class="q" start="1"><li><div class="line"></div><div class="line"></div></li></ol>
+<h2>🗓️ Vlastivěda 3 – Časová osa placení</h2>
+<h3>A. Seřaď od nejstaršího (1) po dnešek (5)</h3>
+<table><tr><th>Pořadí</th><th>Jak se platilo</th></tr><tr><td></td><td>bankovky</td></tr><tr><td></td><td>výměna zboží za zboží</td></tr><tr><td></td><td>platební karta a mobil</td></tr><tr><td></td><td>dobytek, sůl, kousky kovu</td></tr><tr><td></td><td>mince (pražský groš)</td></tr></table>
+<h2>⚖️ Vlastivěda 4 – Směňujeme ⭐</h2>
+<h3>A. Na trhu platí: 1 hrnec = 2 pytle obilí, 1 pár bot = 3 hrnce</h3>
+<ol class="q" start="1"><li>Kolik pytlů obilí dáš za 3 hrnce?<div class="line"></div></li><li>Kolik hrnců dostaneš za 2 páry bot?<div class="line"></div></li><li>Kolik pytlů obilí stojí 1 pár bot?<div class="line"></div></li></ol>
+<h2>💻 Online navíc</h2><p class="small"><b>Školákov</b> (externí web, ne ze školy; volně, bez přihlášení): <a href="https://skolakov.eu/vlastiveda-4-trida">Vlastivěda 4. třída</a><br><b>Školní účet:</b> Umíme to (hrazeno školou), Google Classroom.</p>
+<div class="page"></div><div class="sol"><h1>Řešení (pro rodiče)</h1><h3>Vlastivěda 1</h3><p><b>A.</b> 1. Výměna zboží za jiné zboží. 2. Druhý člověk tu věc třeba nepotřeboval. 3. dobytkem, solí, kousky kovu (dvě z nich). 4. pražský groš. 5. mincemi, bankovkami, platební kartou, mobilem (tři z nich).</p><p><b>B.</b> výměna, solí, groš, korunou, bance</p><h3>Vlastivěda 2</h3><p><b>A.</b> kovář – b) podkovy a nářadí ze železa, hrnčíř – d) hrnce a misky z hlíny, švec – e) boty, pekař – a) chléb a pečivo, tkadlec – f) látky na tkalcovském stavu, bednář – c) sudy a kádě ze dřeva</p><p><b>B.</b> lékař – v nemocnici (v ordinaci), učitelka – ve škole, prodavač – v obchodě, pošťák – na poště</p><p><b>C.</b> vlastní odpověď</p><h3>Vlastivěda 3</h3><p><b>A.</b> 1. výměna zboží za zboží, 2. dobytek, sůl, kousky kovu, 3. mince (pražský groš), 4. bankovky, 5. platební karta a mobil (v tabulce: bankovky 4, výměna 1, karta 5, dobytek/sůl 2, mince 3)</p><h3>Vlastivěda 4</h3><p><b>A.</b> 1. 3 · 2 = 6 pytlů 2. 2 · 3 = 6 hrnců 3. 1 pár bot = 3 hrnce = 3 · 2 = 6 pytlů</p></div>
+</body></html>
