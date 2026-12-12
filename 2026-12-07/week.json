@@ -1,0 +1,336 @@
+{
+ "week_start": "2026-12-07",
+ "label": "7.–11. 12. 2026",
+ "generated": "12. 12. 2026",
+ "children": [
+  {
+   "code": "F",
+   "grade": 4,
+   "emoji": "🧒",
+   "summary": "Předvánoční týden se souhrnným ověřením vyjmenovaných slov, čtením s porozuměním, pranostikami, šiframi a logickými úlohami, opakováním slovesa být a města v angličtině a prezentacemi o domácích mazlíčcích.",
+   "focus": [
+    {
+     "subject": "ČJ",
+     "topic": "Slovní druhy a mluvnické kategorie",
+     "why": "k upevnění"
+    },
+    {
+     "subject": "ČJ",
+     "topic": "Stavba slova a pravopis i/y",
+     "why": "k upevnění"
+    },
+    {
+     "subject": "M",
+     "topic": "Zaokrouhlování a písemné sčítání a odčítání – kontrola zkouškou",
+     "why": "k upevnění"
+    },
+    {
+     "subject": "M",
+     "topic": "Slovní úlohy a přednost početních operací",
+     "why": "k upevnění"
+    },
+    {
+     "subject": "AJ",
+     "topic": "Sloveso být – am / is / are",
+     "why": "k upevnění"
+    },
+    {
+     "subject": "PŘ",
+     "topic": "Domácí mazlíčci – želva, morče, křeček",
+     "why": "nové téma"
+    }
+   ],
+   "report": {
+    "html": "prehled-f.html",
+    "pdf": "prehled-f.pdf"
+   },
+   "homework": {
+    "pdf": "f-ukolnicek.pdf",
+    "html": "f-ukolnicek.html",
+    "days": "Ne 13. 12. – So 19. 12."
+   },
+   "sheets": [
+    {
+     "title": "Čeština",
+     "pdf": "f-procvicovani-cj.pdf",
+     "html": "f-procvicovani-cj.html"
+    },
+    {
+     "title": "Matematika",
+     "pdf": "f-procvicovani-m.pdf",
+     "html": "f-procvicovani-m.html"
+    },
+    {
+     "title": "Angličtina",
+     "pdf": "f-procvicovani-aj.pdf",
+     "html": "f-procvicovani-aj.html"
+    },
+    {
+     "title": "Přírodověda",
+     "pdf": "f-procvicovani-pr.pdf",
+     "html": "f-procvicovani-pr.html"
+    }
+   ],
+   "interactive": [
+    {
+     "title": "Pranostiky",
+     "subject": "Čeština",
+     "emoji": "🌦️",
+     "url": "https://frodcode.github.io/skola/4-rocnik/cestina/pranostiky.html",
+     "new": true
+    },
+    {
+     "title": "Domácí mazlíčci",
+     "subject": "Přírodověda",
+     "emoji": "🐢",
+     "url": "https://frodcode.github.io/skola/4-rocnik/prirodoveda/domaci-mazlicci.html",
+     "new": true
+    },
+    {
+     "title": "Vyjmenovaná slova",
+     "subject": "Čeština",
+     "emoji": "📜",
+     "url": "https://frodcode.github.io/skola/4-rocnik/cestina/vyjmenovana-slova.html",
+     "new": false
+    },
+    {
+     "title": "Slovní druhy",
+     "subject": "Čeština",
+     "emoji": "🏷️",
+     "url": "https://frodcode.github.io/skola/4-rocnik/cestina/slovni-druhy.html",
+     "new": false
+    },
+    {
+     "title": "Mluvnické kategorie",
+     "subject": "Čeština",
+     "emoji": "🧩",
+     "url": "https://frodcode.github.io/skola/4-rocnik/cestina/mluvnicke-kategorie.html",
+     "new": false
+    },
+    {
+     "title": "Stavba slova",
+     "subject": "Čeština",
+     "emoji": "🧱",
+     "url": "https://frodcode.github.io/skola/4-rocnik/cestina/stavba-slova.html",
+     "new": false
+    },
+    {
+     "title": "Čtení s porozuměním",
+     "subject": "Čeština",
+     "emoji": "📖",
+     "url": "https://frodcode.github.io/skola/4-rocnik/cestina/cteni-s-porozumenim.html",
+     "new": false
+    },
+    {
+     "title": "Zaokrouhlování",
+     "subject": "Matematika",
+     "emoji": "🎯",
+     "url": "https://frodcode.github.io/skola/4-rocnik/matematika/zaokrouhlovani.html",
+     "new": false
+    },
+    {
+     "title": "Písemné sčítání a odčítání",
+     "subject": "Matematika",
+     "emoji": "✏️",
+     "url": "https://frodcode.github.io/skola/4-rocnik/matematika/pisemne-scitani-odcitani.html",
+     "new": false
+    },
+    {
+     "title": "Slovní úlohy",
+     "subject": "Matematika",
+     "emoji": "🧮",
+     "url": "https://frodcode.github.io/skola/4-rocnik/matematika/slovni-ulohy.html",
+     "new": false
+    },
+    {
+     "title": "Násobilka",
+     "subject": "Matematika",
+     "emoji": "✖️",
+     "url": "https://frodcode.github.io/skola/4-rocnik/matematika/nasobilka.html",
+     "new": false
+    },
+    {
+     "title": "Logické úlohy",
+     "subject": "Matematika",
+     "emoji": "🤔",
+     "url": "https://frodcode.github.io/skola/4-rocnik/matematika/logicke-ulohy.html",
+     "new": false
+    },
+    {
+     "title": "Sloveso být – to be",
+     "subject": "Angličtina",
+     "emoji": "🙋",
+     "url": "https://frodcode.github.io/skola/4-rocnik/anglictina/sloveso-byt.html",
+     "new": false
+    },
+    {
+     "title": "Ve městě – Places in the town",
+     "subject": "Angličtina",
+     "emoji": "🏙️",
+     "url": "https://frodcode.github.io/skola/4-rocnik/anglictina/mesto.html",
+     "new": false
+    }
+   ],
+   "workbooks": [
+    {
+     "topic": "Zaokrouhlování",
+     "book": "Hravý početník – 1. díl",
+     "where": "HP1 s. 2"
+    },
+    {
+     "topic": "Písemné sčítání a odčítání",
+     "book": "Hravý početník – 1. díl",
+     "where": "HP1 s. 7"
+    },
+    {
+     "topic": "Malá násobilka (přednost operací)",
+     "book": "Hravý početník – 1. díl",
+     "where": "HP1 s. 5"
+    },
+    {
+     "topic": "Vyjmenovaná slova – opakování všech",
+     "book": "Procvičování pravopisu – český jazyk",
+     "where": "PP s. 5"
+    },
+    {
+     "topic": "Slovní druhy – určování",
+     "book": "Procvičuji si slovní druhy",
+     "where": "SD; PP s. 28"
+    },
+    {
+     "topic": "Podstatná jména (mluvnické kategorie)",
+     "book": "Procvičuji si slovní druhy",
+     "where": "SD s. 2; PP s. 29"
+    },
+    {
+     "topic": "Slovesa (mluvnické kategorie)",
+     "book": "Procvičuji si slovní druhy",
+     "where": "SD s. 16; PP s. 34"
+    },
+    {
+     "topic": "Předpony a předložky (stavba slova)",
+     "book": "Procvičování pravopisu – český jazyk",
+     "where": "PP s. 8"
+    }
+   ]
+  },
+  {
+   "code": "B",
+   "grade": 2,
+   "emoji": "👧",
+   "summary": "Týden s pravopisem u, ú, ů, druhy vět, přepisem do psacího písma, sčítáním do 100 a rýsováním přímky a úsečky.",
+   "focus": [
+    {
+     "subject": "M",
+     "topic": "Odčítání do 20 s přechodem přes desítku",
+     "why": "k upevnění"
+    },
+    {
+     "subject": "ČJ",
+     "topic": "Tvrdé a měkké souhlásky – i/y",
+     "why": "k upevnění"
+    },
+    {
+     "subject": "ČJ",
+     "topic": "u, ú, ů",
+     "why": "probírané téma"
+    },
+    {
+     "subject": "M",
+     "topic": "Přímka a úsečka – rýsování",
+     "why": "nové téma"
+    },
+    {
+     "subject": "AJ",
+     "topic": "Farm animals a čísla",
+     "why": "opakování ke kontrolní práci"
+    }
+   ],
+   "report": {
+    "html": "prehled-b.html",
+    "pdf": "prehled-b.pdf"
+   },
+   "homework": {
+    "pdf": "b-ukolnicek.pdf",
+    "html": "b-ukolnicek.html",
+    "days": "Ne 13. 12. – So 19. 12."
+   },
+   "sheets": [
+    {
+     "title": "Čeština",
+     "pdf": "b-procvicovani-cj.pdf",
+     "html": "b-procvicovani-cj.html"
+    },
+    {
+     "title": "Matematika",
+     "pdf": "b-procvicovani-m.pdf",
+     "html": "b-procvicovani-m.html"
+    },
+    {
+     "title": "Angličtina",
+     "pdf": "b-procvicovani-aj.pdf",
+     "html": "b-procvicovani-aj.html"
+    }
+   ],
+   "interactive": [
+    {
+     "title": "U, Ú, Ů",
+     "subject": "Čeština",
+     "emoji": "🐝",
+     "url": "https://frodcode.github.io/skola/2-rocnik/cestina/u-u-u.html",
+     "new": false
+    },
+    {
+     "title": "Druhy vět",
+     "subject": "Čeština",
+     "emoji": "❓",
+     "url": "https://frodcode.github.io/skola/2-rocnik/cestina/druhy-vet.html",
+     "new": false
+    },
+    {
+     "title": "Tvrdé a měkké souhlásky",
+     "subject": "Čeština",
+     "emoji": "🧱",
+     "url": "https://frodcode.github.io/skola/2-rocnik/cestina/tvrde-mekke-souhlasky.html",
+     "new": false
+    },
+    {
+     "title": "Počítání do 100",
+     "subject": "Matematika",
+     "emoji": "💯",
+     "url": "https://frodcode.github.io/skola/2-rocnik/matematika/do-100-bez-prechodu.html",
+     "new": false
+    },
+    {
+     "title": "Do 20 s přechodem",
+     "subject": "Matematika",
+     "emoji": "🔟",
+     "url": "https://frodcode.github.io/skola/2-rocnik/matematika/do-20-s-prechodem.html",
+     "new": false
+    },
+    {
+     "title": "Druhy čar",
+     "subject": "Matematika",
+     "emoji": "📏",
+     "url": "https://frodcode.github.io/skola/2-rocnik/matematika/druhy-car.html",
+     "new": false
+    },
+    {
+     "title": "Zvířata na farmě",
+     "subject": "Angličtina",
+     "emoji": "🐄",
+     "url": "https://frodcode.github.io/skola/2-rocnik/anglictina/zvirata-na-farme.html",
+     "new": false
+    },
+    {
+     "title": "Čísla",
+     "subject": "Angličtina",
+     "emoji": "🔢",
+     "url": "https://frodcode.github.io/skola/2-rocnik/anglictina/cisla.html",
+     "new": false
+    }
+   ],
+   "workbooks": []
+  }
+ ]
+}
